@@ -1,0 +1,8 @@
+Для Laravel 11/12, якщо routes/api.php ще не підключений, у bootstrap/app.php додайте api: __DIR__.'/../routes/api.php' до withRouting():
+
+->withRouting(
+    web: __DIR__.'/../routes/web.php',
+    api: __DIR__.'/../routes/api.php',
+    commands: __DIR__.'/../routes/console.php',
+    health: '/up',
+)
